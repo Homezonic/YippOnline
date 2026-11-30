@@ -34,7 +34,6 @@ if (!$includeCheck) {
 				<h3 data-bs-target="#collapse-3">Contact Info</h3>
 				<div class="collapse dont-collapse-sm contacts" id="collapse-3">
 					<ul>
-						<li><i class="ti-home"></i><a href="https://www.google.com/maps/search/?api=1&query=Ikeja+Lagos" target="_blank" rel="noreferrer">Ikeja, Lagos</a></li>
 						<li><i class="ti-headphone-alt"></i><a href="tel://+23058038524">+230 5803 8524</a></li>
 						<li><i class="ti-email"></i><a href="mailto:info@yipp.onlin">info@yipp.onlin</a></li>
 					</ul>
